@@ -1,0 +1,7 @@
+.env
+keys/
+*.p8
+*.pub
+.venv/
+__pycache__/
+.DS_Store
